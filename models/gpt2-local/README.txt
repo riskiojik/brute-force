@@ -1,0 +1,1 @@
+# Tempatkan file model GPT-2 lokal Anda di sini

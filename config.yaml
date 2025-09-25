@@ -1,0 +1,9 @@
+voucher_length: 8
+attempts: 20
+threads_count: 10
+voucher_price: 10000
+form_user_field: voucher
+portal_url: "http://localhost:8080"
+mac_remove_endpoint: "/remove_mac?mac={mac}"
+logout_endpoint: "/logout"
+voucher_history: "data/voucher_history.txt"

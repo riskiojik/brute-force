@@ -1,0 +1,6 @@
+transformers
+torch
+numpy
+pyyaml
+requests
+beautifulsoup4
